@@ -1,4 +1,4 @@
-package seunomeaqui.modeloprojetofinal.users.dto;
+package renan.modeloprojetofinal.users.dto;
 
 public record UserUpdateEmailDTO(String email) {
 }
